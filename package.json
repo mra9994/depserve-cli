@@ -1,0 +1,32 @@
+{
+  "name": "depserve-cli",
+  "version": "1.0.0",
+  "description": "CLI for DepServe — deploy Docker Compose apps via git archive + live logs",
+  "bin": {
+    "depserve": "./bin/depserve.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "depserve.json.example"
+  ],
+  "scripts": {
+    "start": "node ./bin/depserve.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "depserve",
+    "deploy",
+    "docker-compose"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "picocolors": "^1.1.1"
+  }
+}
